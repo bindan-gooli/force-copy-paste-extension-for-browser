@@ -26,4 +26,6 @@ Since this is an unpacked extension, you can easily load it directly into Google
 If this extension saved you time or frustration, please consider leaving a review or giving this repository a ⭐ star! Contributions and bug reports are always welcome, and please conatact me if you have any other project ideas or any suggestions on how can i improve the projects.
 
 ## AUTHOR
+[bindan-gooli](https://github.com/bindan-gooli)
+
 
