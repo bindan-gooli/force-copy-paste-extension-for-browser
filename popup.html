@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Force Copy Paste Pro</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            <h1>Force Copy</h1>
+        </div>
+        
+        <div class="status-card">
+            <div class="status-info">
+                <span class="status-label">Extension Status</span>
+                <span class="status-text" id="statusText">Active</span>
+            </div>
+            <label class="toggle-switch">
+                <input type="checkbox" id="toggleSwitch" checked>
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <div class="footer">
+            <p>Empowering your web experience</p>
+        </div>
+    </div>
+    <script>
+        if (typeof chrome === 'undefined') {
+            window.chrome = {
+                storage: { local: { get: (keys, cb) => cb({isEnabled: true}), set: (obj) => {} } },
+                tabs: { query: (q, cb) => cb([]), sendMessage: () => {} }
+            };
+        }
+    </script>
+    <script src="popup.js"></script>
+</body>
+</html>

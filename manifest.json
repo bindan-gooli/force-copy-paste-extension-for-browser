@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Force Copy Paste Pro",
+  "version": "2.0",
+  "description": "Premium extension to enable copy, paste, right-click, and text selection on restrictive websites.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Force Copy Paste Pro"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
